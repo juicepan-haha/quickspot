@@ -32,7 +32,9 @@ pack:
 	@echo "Packed: $(ZIP_FILE)"
 
 install: pack
+	rm -rf "$(INSTALL_DIR)"
 	gnome-extensions install --force $(ZIP_FILE)
+	chmod 0644 "$(INSTALL_DIR)/schemas/gschemas.compiled"
 	@echo "Installed to $(INSTALL_DIR). Log out and back in on Wayland to load new JS modules."
 
 test:
