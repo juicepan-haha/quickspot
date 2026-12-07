@@ -36,7 +36,7 @@ install: pack
 	mkdir -p "$(INSTALL_DIR)"
 	python3 -m zipfile -e $(ZIP_FILE) "$(INSTALL_DIR)"
 	glib-compile-schemas --strict "$(INSTALL_DIR)/schemas"
-	chmod 0644 "$(INSTALL_DIR)/schemas/gschemas.compiled"
+	chmod -R u=rwX,go=rX "$(INSTALL_DIR)"
 	@echo "Installed to $(INSTALL_DIR). Log out and back in on Wayland to load new JS modules."
 
 test:
