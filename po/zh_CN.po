@@ -1,0 +1,715 @@
+# Simplified Chinese translation for QuickSpot.
+# Copyright (C) 2026 juicepan-haha
+# This file is distributed under the same license as the QuickSpot package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: QuickSpot\n"
+"Report-Msgid-Bugs-To: https://github.com/juicepan-haha/quickspot/issues\n"
+"POT-Creation-Date: 2026-12-07 22:47+0800\n"
+"PO-Revision-Date: 2026-12-07 22:50+0800\n"
+"Last-Translator: juicepan-haha <yukong458@gmail.com>\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: prefs.js:63
+msgid "Shortcuts"
+msgstr "快捷键"
+
+#: prefs.js:68
+msgid "Toggle Shortcut"
+msgstr "唤起快捷键"
+
+#: prefs.js:69
+msgid ""
+"If using Alt+Space, first unbind \"Activate the window menu\" in Settings → "
+"Keyboard → Shortcuts → Windows."
+msgstr ""
+"如果使用 Alt+Space，请先在系统设置 → 键盘 → 快捷键 → 窗口中取消「激活窗口菜单」的 Alt+Space。"
+
+#: prefs.js:73
+msgid "Custom Shortcut"
+msgstr "自定义快捷键"
+
+#: prefs.js:74
+msgid ""
+"Click this row then press a key combination · Esc to cancel · Backspace to "
+"clear"
+msgstr "点击此行后按下组合键 · Esc 取消 · Backspace 清除"
+
+#: prefs.js:98
+msgid "Press a key combination…"
+msgstr "请按下组合键…"
+
+#: prefs.js:128
+msgid "Invalid shortcut (must include Ctrl / Alt / Super)"
+msgstr "无效组合，请重试（需包含 Ctrl / Alt / Super）"
+
+#: prefs.js:148
+msgid "Common Presets"
+msgstr "常用预设"
+
+#: prefs.js:149
+msgid "Quickly switch to a common launcher shortcut"
+msgstr "一键切换常用快捷键"
+
+#: prefs.js:180
+msgid "Appearance"
+msgstr "外观"
+
+#: prefs.js:185
+msgid "Interface & Theme"
+msgstr "界面与主题"
+
+#: prefs.js:188
+msgid "Color Theme"
+msgstr "配色主题"
+
+#: prefs.js:188
+msgid "Follows GNOME light/dark style by default"
+msgstr "默认自动跟随 GNOME 浅色/深色风格"
+
+#: prefs.js:189
+msgid "Follow System"
+msgstr "跟随系统"
+
+#: prefs.js:190
+msgid "Dark"
+msgstr "深色"
+
+#: prefs.js:191
+msgid "Light"
+msgstr "浅色"
+
+#: prefs.js:194
+msgid "Font Size"
+msgstr "字体大小"
+
+#: prefs.js:194
+msgid "Scale search input and list typography"
+msgstr "调整搜索框与列表文字大小"
+
+#: prefs.js:195
+msgid "Small"
+msgstr "偏小"
+
+#: prefs.js:196
+msgid "Medium"
+msgstr "标准"
+
+#: prefs.js:197
+msgid "Large"
+msgstr "偏大"
+
+#: prefs.js:201
+msgid "Panel Width (px)"
+msgstr "面板宽度（px）"
+
+#: prefs.js:202
+msgid "Full 560–1100 px range (automatically clamped to screen width)"
+msgstr "支持 560–1100 像素全范围调节（自动适配屏幕宽度）"
+
+#: prefs.js:214
+msgid "Right Preview Pane"
+msgstr "右侧预览栏"
+
+#: prefs.js:214
+msgid ""
+"Show large icons, file metadata, text snippets, math cards, and definitions"
+msgstr "显示大图标、文件信息、文本摘要、计算卡片和词典释义"
+
+#: prefs.js:221
+msgid "Search & Features"
+msgstr "搜索与功能"
+
+#: prefs.js:226
+msgid "Search Engine & Modules"
+msgstr "搜索引擎与模块开关"
+
+#: prefs.js:229
+msgid "Default Web Search Engine"
+msgstr "默认网页搜索引擎"
+
+#: prefs.js:229
+msgid "Used for \"? query\" or when no local results match"
+msgstr "输入 ? 关键词 或无本地结果时使用"
+
+#: prefs.js:233 lib/providers.js:24
+msgid "Baidu"
+msgstr "百度"
+
+#: prefs.js:236
+msgid "Global File Search"
+msgstr "全局文件搜索"
+
+#: prefs.js:236
+msgid ""
+"Async search under $HOME via fd / localsearch (Ctrl+Enter reveals folder)"
+msgstr "异步搜索家目录文件（基于 fd / LocalSearch），支持 Ctrl+Enter 定位目录"
+
+#: prefs.js:237
+msgid "GNOME Search Providers"
+msgstr "GNOME 原生搜索提供者"
+
+#: prefs.js:237
+msgid ""
+"Integrate Calendar, Clocks, Characters, Firefox via D-Bus SearchProvider2"
+msgstr "通过 D-Bus 接入日历、时钟、字符表、Firefox 等（遵循系统搜索设置）"
+
+#: prefs.js:238 lib/extras.js:359
+msgid "Browser Bookmarks"
+msgstr "浏览器书签"
+
+#: prefs.js:238
+msgid "Read bookmarks from Chrome, Chromium, Brave, Edge, and Vivaldi profiles"
+msgstr "自动读取 Chrome / Chromium / Brave / Edge / Vivaldi 各配置书签"
+
+#: prefs.js:239 lib/extras.js:191
+msgid "Clipboard History"
+msgstr "剪贴板历史"
+
+#: prefs.js:239
+msgid ""
+"Type \"cb\" to browse recent copies; disabling stops monitoring and clears "
+"memory"
+msgstr "输入 cb 查看最近复制记录；关闭后立即停止监听并清空内存记录"
+
+#: prefs.js:240
+msgid "Online Dictionary & Translation"
+msgstr "词典与翻译"
+
+#: prefs.js:240
+msgid ""
+"Type \"dict <word>\" for definitions or \"tr / fy <text>\" for live "
+"translation"
+msgstr "输入 dict 单词 查词典，输入 fy / tr 文本 实时中英互译"
+
+#: prefs.js:243
+msgid "HTTP/SOCKS Proxy (optional, e.g. http://127.0.0.1:7897)"
+msgstr "网络代理（可选，如 http://127.0.0.1:7897）"
+
+#: lib/dbusProviders.js:315
+#, javascript-format
+msgid "From %s"
+msgstr "来自 %s"
+
+#: lib/extras.js:193
+#, javascript-format
+msgid "%d chars · Press Enter to copy"
+msgstr "%d 个字符 · 按 Enter 复制"
+
+#: lib/extras.js:195
+msgid "Clipboard"
+msgstr "剪贴板"
+
+#: lib/extras.js:200
+msgid "Copied to clipboard"
+msgstr "已复制到剪贴板"
+
+#: lib/extras.js:558 lib/extras.js:602
+msgid "Dictionary"
+msgstr "词典"
+
+#: lib/extras.js:562
+msgid "Youdao"
+msgstr "有道词典"
+
+#: lib/extras.js:566
+msgid "Youdao Dictionary"
+msgstr "有道词典释义"
+
+#: lib/extras.js:572 lib/extras.js:616
+msgid "QuickSpot Dictionary"
+msgstr "QuickSpot 词典"
+
+#: lib/extras.js:572 lib/extras.js:616
+#, javascript-format
+msgid "Copied definition for \"%s\""
+msgstr "已复制「%s」释义"
+
+#: lib/extras.js:606
+msgid "English Dict"
+msgstr "英英词典"
+
+#: lib/extras.js:632 lib/extras.js:643
+msgid "Translation"
+msgstr "翻译"
+
+#: lib/extras.js:634 lib/providers.js:436 lib/providers.js:459
+msgid "Press Enter to copy"
+msgstr "按 Enter 复制"
+
+#: lib/extras.js:642 lib/popup.js:873 lib/popup.js:880
+msgid "Source"
+msgstr "来源"
+
+#: lib/extras.js:648
+msgid "QuickSpot Translation"
+msgstr "QuickSpot 翻译"
+
+#: lib/extras.js:648
+#, javascript-format
+msgid "Copied translation: %s"
+msgstr "已复制译文：%s"
+
+#: lib/extras.js:660
+msgid "Google Translate"
+msgstr "Google 翻译"
+
+#: lib/fileSearch.js:156
+msgid "Folder"
+msgstr "文件夹"
+
+#: lib/fileSearch.js:217
+msgid "Ctrl+Enter Reveal in folder"
+msgstr "Ctrl+Enter 定位所在文件夹"
+
+#: lib/fileSearch.js:341
+msgid "Recent"
+msgstr "最近"
+
+#: lib/fileSearch.js:341
+msgid "Recent Files"
+msgstr "最近文件"
+
+#: lib/fileSearch.js:465
+msgid "File"
+msgstr "文件"
+
+#: lib/fileSearch.js:465
+msgid "Files"
+msgstr "全局文件"
+
+#: lib/math.js:196
+msgid "Length Conversion"
+msgstr "长度换算"
+
+#: lib/math.js:228
+msgid "Weight Conversion"
+msgstr "重量换算"
+
+#: lib/math.js:254
+msgid "Data Size Conversion"
+msgstr "存储换算"
+
+#: lib/math.js:272
+msgid "Time Conversion"
+msgstr "时间换算"
+
+#: lib/math.js:298
+msgid "Speed Conversion"
+msgstr "速度换算"
+
+#: lib/math.js:400
+msgid "Temperature Conversion"
+msgstr "温度换算"
+
+#: lib/math.js:436
+msgid "Live Currency Conversion"
+msgstr "实时汇率换算"
+
+#: lib/math.js:436
+msgid "Currency Conversion (Offline Reference)"
+msgstr "汇率换算（离线参考）"
+
+#: lib/popup.js:176
+msgid "Search apps, files, windows, or calculate…"
+msgstr "搜索应用、文件、窗口或输入公式…"
+
+#: lib/popup.js:245
+msgid ""
+"↑↓ Select · Enter Open · Ctrl+1~9 Jump · cb Clipboard · tr Translate · dict "
+"Dictionary · > Command"
+msgstr "↑↓ 选择 · Enter 打开 · Ctrl+1~9 直达 · cb 剪贴板 · fy 翻译 · dict 词典 · > 命令"
+
+#: lib/popup.js:550 lib/popup.js:557 lib/providers.js:413 lib/providers.js:420
+msgid "Dictionary & Translation"
+msgstr "词典与翻译"
+
+#: lib/popup.js:551
+msgid "No results found (or network unavailable)"
+msgstr "未查到结果（或当前网络不可用）"
+
+#: lib/popup.js:554
+msgid "Info"
+msgstr "提示"
+
+#: lib/popup.js:558
+#, javascript-format
+msgid "No results found for \"%s\""
+msgstr "未能查询到「%s」"
+
+#: lib/popup.js:647
+msgid "Results"
+msgstr "结果"
+
+#: lib/popup.js:831 lib/providers.js:466
+msgid "Calculation"
+msgstr "数学计算"
+
+#: lib/popup.js:838
+msgid "Clipboard Preview"
+msgstr "剪贴板内容预览"
+
+#: lib/popup.js:842
+msgid "Characters"
+msgstr "字符数"
+
+#: lib/popup.js:863 lib/popup.js:899
+msgid "Type"
+msgstr "类型"
+
+#: lib/popup.js:863
+msgid "Application"
+msgstr "应用程序"
+
+#: lib/popup.js:864 lib/providers.js:370 lib/providers.js:372
+msgid "Command"
+msgstr "命令"
+
+#: lib/popup.js:866
+msgid "Launched"
+msgstr "已启动"
+
+#: lib/popup.js:866
+#, javascript-format
+msgid "%d times"
+msgstr "%d 次"
+
+#: lib/popup.js:870 lib/providers.js:251
+msgid "App"
+msgstr "应用"
+
+#: lib/popup.js:870
+msgid "Window"
+msgstr "窗口"
+
+#: lib/popup.js:871
+msgid "Workspace"
+msgstr "工作区"
+
+#: lib/popup.js:871 lib/providers.js:181
+#, javascript-format
+msgid "Workspace %d"
+msgstr "工作区 %d"
+
+#: lib/popup.js:885
+msgid "Path"
+msgstr "路径"
+
+#: lib/popup.js:897
+msgid "Size"
+msgstr "大小"
+
+#: lib/popup.js:898
+msgid "Modified"
+msgstr "修改时间"
+
+#: lib/providers.js:52
+msgid "Wi-Fi Settings"
+msgstr "Wi-Fi 设置"
+
+#: lib/providers.js:52
+msgid "Wireless networks and hotspot"
+msgstr "无线网络与热点"
+
+#: lib/providers.js:53
+msgid "Bluetooth Settings"
+msgstr "蓝牙设置"
+
+#: lib/providers.js:53
+msgid "Manage Bluetooth devices and pairing"
+msgstr "管理蓝牙设备与配对"
+
+#: lib/providers.js:54
+msgid "Network Settings"
+msgstr "网络设置"
+
+#: lib/providers.js:54
+msgid "Wired network, VPN, and proxy"
+msgstr "有线网络、VPN 与代理"
+
+#: lib/providers.js:55
+msgid "Display Settings"
+msgstr "显示器设置"
+
+#: lib/providers.js:55
+msgid "Resolution, scaling, refresh rate, and Night Light"
+msgstr "分辨率、缩放、刷新率与夜灯"
+
+#: lib/providers.js:56
+msgid "Sound Settings"
+msgstr "声音设置"
+
+#: lib/providers.js:56
+msgid "Volume, input/output devices, and alert sounds"
+msgstr "音量、输入输出设备与音效"
+
+#: lib/providers.js:57
+msgid "Power Settings"
+msgstr "电源设置"
+
+#: lib/providers.js:57
+msgid "Power modes, screen blanking, and battery"
+msgstr "性能模式、息屏与电池管理"
+
+#: lib/providers.js:58
+msgid "Appearance & Wallpaper"
+msgstr "外观与壁纸"
+
+#: lib/providers.js:58
+msgid "Light/Dark style, accent color, and background"
+msgstr "浅色/深色风格、强调色与背景"
+
+#: lib/providers.js:59
+msgid "Keyboard & Shortcuts"
+msgstr "键盘与快捷键"
+
+#: lib/providers.js:59
+msgid "Input sources and custom keyboard shortcuts"
+msgstr "输入源与自定义快捷键"
+
+#: lib/providers.js:60
+msgid "Mouse & Touchpad"
+msgstr "鼠标和触摸板"
+
+#: lib/providers.js:60
+msgid "Pointer speed, natural scrolling, and gestures"
+msgstr "指针速度、自然滚动与手势"
+
+#: lib/providers.js:61
+msgid "Notifications"
+msgstr "通知设置"
+
+#: lib/providers.js:61
+msgid "Do Not Disturb and application notifications"
+msgstr "免打扰与应用通知管理"
+
+#: lib/providers.js:62
+msgid "Apps & Default Handlers"
+msgstr "应用与默认程序"
+
+#: lib/providers.js:62
+msgid "Manage app permissions and default applications"
+msgstr "管理应用权限与默认打开方式"
+
+#: lib/providers.js:63
+msgid "Privacy & Security"
+msgstr "隐私与安全"
+
+#: lib/providers.js:63
+msgid "Screen lock, location, and file history"
+msgstr "锁屏、定位与文件历史"
+
+#: lib/providers.js:64
+msgid "Multitasking & Workspaces"
+msgstr "多任务与工作区"
+
+#: lib/providers.js:64
+msgid "Hot corner, active screen edges, and workspaces"
+msgstr "热角、活动屏幕边缘与工作区"
+
+#: lib/providers.js:65
+msgid "System & About"
+msgstr "系统与关于"
+
+#: lib/providers.js:65
+msgid "Date & time, region, users, and device info"
+msgstr "日期时间、地区语言、用户与设备信息"
+
+#: lib/providers.js:72 lib/providers.js:495 lib/providers.js:524
+msgid "System Settings"
+msgstr "系统设置"
+
+#: lib/providers.js:73
+msgid "Open GNOME Control Center"
+msgstr "打开 GNOME 控制中心"
+
+#: lib/providers.js:75 lib/providers.js:84 lib/providers.js:93
+#: lib/providers.js:103 lib/providers.js:112 lib/providers.js:122
+#: lib/providers.js:131 lib/providers.js:140
+msgid "System"
+msgstr "系统"
+
+#: lib/providers.js:81
+msgid "Screenshot / Screencast"
+msgstr "截图 / 录屏"
+
+#: lib/providers.js:82
+msgid "Open GNOME interactive screenshot UI"
+msgstr "打开 GNOME 截图界面"
+
+#: lib/providers.js:90
+msgid "Lock Screen"
+msgstr "锁定屏幕"
+
+#: lib/providers.js:91
+msgid "Lock the current session immediately"
+msgstr "立即锁定当前会话"
+
+#: lib/providers.js:100
+msgid "Suspend / Sleep"
+msgstr "挂起 / 睡眠"
+
+#: lib/providers.js:101
+msgid "Put the computer into low-power sleep mode"
+msgstr "让电脑进入低功耗睡眠状态"
+
+#: lib/providers.js:109
+msgid "Log Out"
+msgstr "注销登录"
+
+#: lib/providers.js:110
+msgid "Open the log out confirmation dialog"
+msgstr "打开注销确认框"
+
+#: lib/providers.js:119
+msgid "Restart"
+msgstr "重新启动"
+
+#: lib/providers.js:120
+msgid "Open the restart confirmation dialog"
+msgstr "打开重启确认框"
+
+#: lib/providers.js:128
+msgid "Power Off"
+msgstr "关机"
+
+#: lib/providers.js:129
+msgid "Open the power off confirmation dialog"
+msgstr "打开关机确认框"
+
+#: lib/providers.js:137
+msgid "Open Trash"
+msgstr "打开回收站"
+
+#: lib/providers.js:138
+msgid "View Trash in the file manager"
+msgstr "在文件管理器中查看回收站"
+
+#: lib/providers.js:187
+msgid "Open Windows"
+msgstr "已打开窗口"
+
+#: lib/providers.js:188
+msgid "Untitled Window"
+msgstr "未命名窗口"
+
+#: lib/providers.js:192
+#, javascript-format
+msgid "Window #%d"
+msgstr "窗口 #%d"
+
+#: lib/providers.js:251
+msgid "Applications"
+msgstr "应用程序"
+
+#: lib/providers.js:271
+msgid "Desktop Application"
+msgstr "桌面应用程序"
+
+#: lib/providers.js:276
+msgid "Ctrl+Enter New window"
+msgstr "Ctrl+Enter 新建窗口"
+
+#: lib/providers.js:298
+msgid "Web Search"
+msgstr "网页搜索"
+
+#: lib/providers.js:299 lib/providers.js:305
+msgid "Search %s for: %q"
+msgstr "用 %s 搜索：%q"
+
+#: lib/providers.js:307
+msgid "Default Browser"
+msgstr "默认浏览器"
+
+#: lib/providers.js:339
+msgid "Running"
+msgstr "正在运行"
+
+#: lib/providers.js:355
+msgid "Frequent"
+msgstr "常用"
+
+#: lib/providers.js:355
+msgid "Frequent Apps"
+msgstr "常用应用"
+
+#: lib/providers.js:366
+msgid "Run Command"
+msgstr "运行命令"
+
+#: lib/providers.js:368
+msgid "Press Enter to launch command"
+msgstr "按 Enter 异步执行命令"
+
+#: lib/providers.js:373
+msgid "Ctrl+Enter Run in terminal"
+msgstr "Ctrl+Enter 终端运行"
+
+#: lib/providers.js:378
+msgid "QuickSpot Command Failed"
+msgstr "QuickSpot 命令执行失败"
+
+#: lib/providers.js:385
+msgid "QuickSpot Terminal Launch Failed"
+msgstr "QuickSpot 终端运行失败"
+
+#: lib/providers.js:414
+msgid "Looking up…"
+msgstr "正在查询…"
+
+#: lib/providers.js:417
+msgid "Loading"
+msgstr "查询中"
+
+#: lib/providers.js:421
+#, javascript-format
+msgid "Querying online: %s"
+msgstr "正在联网查询：%s"
+
+#: lib/providers.js:434 lib/providers.js:457
+msgid "Calculator & Converter"
+msgstr "计算与换算"
+
+#: lib/providers.js:438
+msgid "FX"
+msgstr "汇率"
+
+#: lib/providers.js:438
+msgid "Convert"
+msgstr "换算"
+
+#: lib/providers.js:447
+#, javascript-format
+msgid "Copied conversion result: %s"
+msgstr "已复制换算结果：%s"
+
+#: lib/providers.js:461
+msgid "Calc"
+msgstr "计算"
+
+#: lib/providers.js:470
+#, javascript-format
+msgid "Copied calculation result: %s"
+msgstr "已复制计算结果：%s"
+
+#: lib/providers.js:499
+msgid "Settings"
+msgstr "设置"
+
+#: lib/providers.js:501
+msgid "GNOME Settings"
+msgstr "GNOME 系统设置"
+
+#: lib/providers.js:530
+msgid "System Action"
+msgstr "系统操作"
+
+#: lib/searchUtils.js:33
+msgid "Disabled"
+msgstr "未设置"

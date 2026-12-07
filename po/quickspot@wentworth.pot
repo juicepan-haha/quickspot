@@ -1,0 +1,716 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the QuickSpot package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: QuickSpot\n"
+"Report-Msgid-Bugs-To: https://github.com/juicepan-haha/quickspot/issues\n"
+"POT-Creation-Date: 2026-12-07 22:47+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: prefs.js:63
+msgid "Shortcuts"
+msgstr ""
+
+#: prefs.js:68
+msgid "Toggle Shortcut"
+msgstr ""
+
+#: prefs.js:69
+msgid ""
+"If using Alt+Space, first unbind \"Activate the window menu\" in Settings → "
+"Keyboard → Shortcuts → Windows."
+msgstr ""
+
+#: prefs.js:73
+msgid "Custom Shortcut"
+msgstr ""
+
+#: prefs.js:74
+msgid ""
+"Click this row then press a key combination · Esc to cancel · Backspace to "
+"clear"
+msgstr ""
+
+#: prefs.js:98
+msgid "Press a key combination…"
+msgstr ""
+
+#: prefs.js:128
+msgid "Invalid shortcut (must include Ctrl / Alt / Super)"
+msgstr ""
+
+#: prefs.js:148
+msgid "Common Presets"
+msgstr ""
+
+#: prefs.js:149
+msgid "Quickly switch to a common launcher shortcut"
+msgstr ""
+
+#: prefs.js:180
+msgid "Appearance"
+msgstr ""
+
+#: prefs.js:185
+msgid "Interface & Theme"
+msgstr ""
+
+#: prefs.js:188
+msgid "Color Theme"
+msgstr ""
+
+#: prefs.js:188
+msgid "Follows GNOME light/dark style by default"
+msgstr ""
+
+#: prefs.js:189
+msgid "Follow System"
+msgstr ""
+
+#: prefs.js:190
+msgid "Dark"
+msgstr ""
+
+#: prefs.js:191
+msgid "Light"
+msgstr ""
+
+#: prefs.js:194
+msgid "Font Size"
+msgstr ""
+
+#: prefs.js:194
+msgid "Scale search input and list typography"
+msgstr ""
+
+#: prefs.js:195
+msgid "Small"
+msgstr ""
+
+#: prefs.js:196
+msgid "Medium"
+msgstr ""
+
+#: prefs.js:197
+msgid "Large"
+msgstr ""
+
+#: prefs.js:201
+msgid "Panel Width (px)"
+msgstr ""
+
+#: prefs.js:202
+msgid "Full 560–1100 px range (automatically clamped to screen width)"
+msgstr ""
+
+#: prefs.js:214
+msgid "Right Preview Pane"
+msgstr ""
+
+#: prefs.js:214
+msgid ""
+"Show large icons, file metadata, text snippets, math cards, and definitions"
+msgstr ""
+
+#: prefs.js:221
+msgid "Search & Features"
+msgstr ""
+
+#: prefs.js:226
+msgid "Search Engine & Modules"
+msgstr ""
+
+#: prefs.js:229
+msgid "Default Web Search Engine"
+msgstr ""
+
+#: prefs.js:229
+msgid "Used for \"? query\" or when no local results match"
+msgstr ""
+
+#: prefs.js:233 lib/providers.js:24
+msgid "Baidu"
+msgstr ""
+
+#: prefs.js:236
+msgid "Global File Search"
+msgstr ""
+
+#: prefs.js:236
+msgid ""
+"Async search under $HOME via fd / localsearch (Ctrl+Enter reveals folder)"
+msgstr ""
+
+#: prefs.js:237
+msgid "GNOME Search Providers"
+msgstr ""
+
+#: prefs.js:237
+msgid ""
+"Integrate Calendar, Clocks, Characters, Firefox via D-Bus SearchProvider2"
+msgstr ""
+
+#: prefs.js:238 lib/extras.js:359
+msgid "Browser Bookmarks"
+msgstr ""
+
+#: prefs.js:238
+msgid "Read bookmarks from Chrome, Chromium, Brave, Edge, and Vivaldi profiles"
+msgstr ""
+
+#: prefs.js:239 lib/extras.js:191
+msgid "Clipboard History"
+msgstr ""
+
+#: prefs.js:239
+msgid ""
+"Type \"cb\" to browse recent copies; disabling stops monitoring and clears "
+"memory"
+msgstr ""
+
+#: prefs.js:240
+msgid "Online Dictionary & Translation"
+msgstr ""
+
+#: prefs.js:240
+msgid ""
+"Type \"dict <word>\" for definitions or \"tr / fy <text>\" for live "
+"translation"
+msgstr ""
+
+#: prefs.js:243
+msgid "HTTP/SOCKS Proxy (optional, e.g. http://127.0.0.1:7897)"
+msgstr ""
+
+#: lib/dbusProviders.js:315
+#, javascript-format
+msgid "From %s"
+msgstr ""
+
+#: lib/extras.js:193
+#, javascript-format
+msgid "%d chars · Press Enter to copy"
+msgstr ""
+
+#: lib/extras.js:195
+msgid "Clipboard"
+msgstr ""
+
+#: lib/extras.js:200
+msgid "Copied to clipboard"
+msgstr ""
+
+#: lib/extras.js:558 lib/extras.js:602
+msgid "Dictionary"
+msgstr ""
+
+#: lib/extras.js:562
+msgid "Youdao"
+msgstr ""
+
+#: lib/extras.js:566
+msgid "Youdao Dictionary"
+msgstr ""
+
+#: lib/extras.js:572 lib/extras.js:616
+msgid "QuickSpot Dictionary"
+msgstr ""
+
+#: lib/extras.js:572 lib/extras.js:616
+#, javascript-format
+msgid "Copied definition for \"%s\""
+msgstr ""
+
+#: lib/extras.js:606
+msgid "English Dict"
+msgstr ""
+
+#: lib/extras.js:632 lib/extras.js:643
+msgid "Translation"
+msgstr ""
+
+#: lib/extras.js:634 lib/providers.js:436 lib/providers.js:459
+msgid "Press Enter to copy"
+msgstr ""
+
+#: lib/extras.js:642 lib/popup.js:873 lib/popup.js:880
+msgid "Source"
+msgstr ""
+
+#: lib/extras.js:648
+msgid "QuickSpot Translation"
+msgstr ""
+
+#: lib/extras.js:648
+#, javascript-format
+msgid "Copied translation: %s"
+msgstr ""
+
+#: lib/extras.js:660
+msgid "Google Translate"
+msgstr ""
+
+#: lib/fileSearch.js:156
+msgid "Folder"
+msgstr ""
+
+#: lib/fileSearch.js:217
+msgid "Ctrl+Enter Reveal in folder"
+msgstr ""
+
+#: lib/fileSearch.js:341
+msgid "Recent"
+msgstr ""
+
+#: lib/fileSearch.js:341
+msgid "Recent Files"
+msgstr ""
+
+#: lib/fileSearch.js:465
+msgid "File"
+msgstr ""
+
+#: lib/fileSearch.js:465
+msgid "Files"
+msgstr ""
+
+#: lib/math.js:196
+msgid "Length Conversion"
+msgstr ""
+
+#: lib/math.js:228
+msgid "Weight Conversion"
+msgstr ""
+
+#: lib/math.js:254
+msgid "Data Size Conversion"
+msgstr ""
+
+#: lib/math.js:272
+msgid "Time Conversion"
+msgstr ""
+
+#: lib/math.js:298
+msgid "Speed Conversion"
+msgstr ""
+
+#: lib/math.js:400
+msgid "Temperature Conversion"
+msgstr ""
+
+#: lib/math.js:436
+msgid "Live Currency Conversion"
+msgstr ""
+
+#: lib/math.js:436
+msgid "Currency Conversion (Offline Reference)"
+msgstr ""
+
+#: lib/popup.js:176
+msgid "Search apps, files, windows, or calculate…"
+msgstr ""
+
+#: lib/popup.js:245
+msgid ""
+"↑↓ Select · Enter Open · Ctrl+1~9 Jump · cb Clipboard · tr Translate · dict "
+"Dictionary · > Command"
+msgstr ""
+
+#: lib/popup.js:550 lib/popup.js:557 lib/providers.js:413 lib/providers.js:420
+msgid "Dictionary & Translation"
+msgstr ""
+
+#: lib/popup.js:551
+msgid "No results found (or network unavailable)"
+msgstr ""
+
+#: lib/popup.js:554
+msgid "Info"
+msgstr ""
+
+#: lib/popup.js:558
+#, javascript-format
+msgid "No results found for \"%s\""
+msgstr ""
+
+#: lib/popup.js:647
+msgid "Results"
+msgstr ""
+
+#: lib/popup.js:831 lib/providers.js:466
+msgid "Calculation"
+msgstr ""
+
+#: lib/popup.js:838
+msgid "Clipboard Preview"
+msgstr ""
+
+#: lib/popup.js:842
+msgid "Characters"
+msgstr ""
+
+#: lib/popup.js:863 lib/popup.js:899
+msgid "Type"
+msgstr ""
+
+#: lib/popup.js:863
+msgid "Application"
+msgstr ""
+
+#: lib/popup.js:864 lib/providers.js:370 lib/providers.js:372
+msgid "Command"
+msgstr ""
+
+#: lib/popup.js:866
+msgid "Launched"
+msgstr ""
+
+#: lib/popup.js:866
+#, javascript-format
+msgid "%d times"
+msgstr ""
+
+#: lib/popup.js:870 lib/providers.js:251
+msgid "App"
+msgstr ""
+
+#: lib/popup.js:870
+msgid "Window"
+msgstr ""
+
+#: lib/popup.js:871
+msgid "Workspace"
+msgstr ""
+
+#: lib/popup.js:871 lib/providers.js:181
+#, javascript-format
+msgid "Workspace %d"
+msgstr ""
+
+#: lib/popup.js:885
+msgid "Path"
+msgstr ""
+
+#: lib/popup.js:897
+msgid "Size"
+msgstr ""
+
+#: lib/popup.js:898
+msgid "Modified"
+msgstr ""
+
+#: lib/providers.js:52
+msgid "Wi-Fi Settings"
+msgstr ""
+
+#: lib/providers.js:52
+msgid "Wireless networks and hotspot"
+msgstr ""
+
+#: lib/providers.js:53
+msgid "Bluetooth Settings"
+msgstr ""
+
+#: lib/providers.js:53
+msgid "Manage Bluetooth devices and pairing"
+msgstr ""
+
+#: lib/providers.js:54
+msgid "Network Settings"
+msgstr ""
+
+#: lib/providers.js:54
+msgid "Wired network, VPN, and proxy"
+msgstr ""
+
+#: lib/providers.js:55
+msgid "Display Settings"
+msgstr ""
+
+#: lib/providers.js:55
+msgid "Resolution, scaling, refresh rate, and Night Light"
+msgstr ""
+
+#: lib/providers.js:56
+msgid "Sound Settings"
+msgstr ""
+
+#: lib/providers.js:56
+msgid "Volume, input/output devices, and alert sounds"
+msgstr ""
+
+#: lib/providers.js:57
+msgid "Power Settings"
+msgstr ""
+
+#: lib/providers.js:57
+msgid "Power modes, screen blanking, and battery"
+msgstr ""
+
+#: lib/providers.js:58
+msgid "Appearance & Wallpaper"
+msgstr ""
+
+#: lib/providers.js:58
+msgid "Light/Dark style, accent color, and background"
+msgstr ""
+
+#: lib/providers.js:59
+msgid "Keyboard & Shortcuts"
+msgstr ""
+
+#: lib/providers.js:59
+msgid "Input sources and custom keyboard shortcuts"
+msgstr ""
+
+#: lib/providers.js:60
+msgid "Mouse & Touchpad"
+msgstr ""
+
+#: lib/providers.js:60
+msgid "Pointer speed, natural scrolling, and gestures"
+msgstr ""
+
+#: lib/providers.js:61
+msgid "Notifications"
+msgstr ""
+
+#: lib/providers.js:61
+msgid "Do Not Disturb and application notifications"
+msgstr ""
+
+#: lib/providers.js:62
+msgid "Apps & Default Handlers"
+msgstr ""
+
+#: lib/providers.js:62
+msgid "Manage app permissions and default applications"
+msgstr ""
+
+#: lib/providers.js:63
+msgid "Privacy & Security"
+msgstr ""
+
+#: lib/providers.js:63
+msgid "Screen lock, location, and file history"
+msgstr ""
+
+#: lib/providers.js:64
+msgid "Multitasking & Workspaces"
+msgstr ""
+
+#: lib/providers.js:64
+msgid "Hot corner, active screen edges, and workspaces"
+msgstr ""
+
+#: lib/providers.js:65
+msgid "System & About"
+msgstr ""
+
+#: lib/providers.js:65
+msgid "Date & time, region, users, and device info"
+msgstr ""
+
+#: lib/providers.js:72 lib/providers.js:495 lib/providers.js:524
+msgid "System Settings"
+msgstr ""
+
+#: lib/providers.js:73
+msgid "Open GNOME Control Center"
+msgstr ""
+
+#: lib/providers.js:75 lib/providers.js:84 lib/providers.js:93
+#: lib/providers.js:103 lib/providers.js:112 lib/providers.js:122
+#: lib/providers.js:131 lib/providers.js:140
+msgid "System"
+msgstr ""
+
+#: lib/providers.js:81
+msgid "Screenshot / Screencast"
+msgstr ""
+
+#: lib/providers.js:82
+msgid "Open GNOME interactive screenshot UI"
+msgstr ""
+
+#: lib/providers.js:90
+msgid "Lock Screen"
+msgstr ""
+
+#: lib/providers.js:91
+msgid "Lock the current session immediately"
+msgstr ""
+
+#: lib/providers.js:100
+msgid "Suspend / Sleep"
+msgstr ""
+
+#: lib/providers.js:101
+msgid "Put the computer into low-power sleep mode"
+msgstr ""
+
+#: lib/providers.js:109
+msgid "Log Out"
+msgstr ""
+
+#: lib/providers.js:110
+msgid "Open the log out confirmation dialog"
+msgstr ""
+
+#: lib/providers.js:119
+msgid "Restart"
+msgstr ""
+
+#: lib/providers.js:120
+msgid "Open the restart confirmation dialog"
+msgstr ""
+
+#: lib/providers.js:128
+msgid "Power Off"
+msgstr ""
+
+#: lib/providers.js:129
+msgid "Open the power off confirmation dialog"
+msgstr ""
+
+#: lib/providers.js:137
+msgid "Open Trash"
+msgstr ""
+
+#: lib/providers.js:138
+msgid "View Trash in the file manager"
+msgstr ""
+
+#: lib/providers.js:187
+msgid "Open Windows"
+msgstr ""
+
+#: lib/providers.js:188
+msgid "Untitled Window"
+msgstr ""
+
+#: lib/providers.js:192
+#, javascript-format
+msgid "Window #%d"
+msgstr ""
+
+#: lib/providers.js:251
+msgid "Applications"
+msgstr ""
+
+#: lib/providers.js:271
+msgid "Desktop Application"
+msgstr ""
+
+#: lib/providers.js:276
+msgid "Ctrl+Enter New window"
+msgstr ""
+
+#: lib/providers.js:298
+msgid "Web Search"
+msgstr ""
+
+#: lib/providers.js:299 lib/providers.js:305
+msgid "Search %s for: %q"
+msgstr ""
+
+#: lib/providers.js:307
+msgid "Default Browser"
+msgstr ""
+
+#: lib/providers.js:339
+msgid "Running"
+msgstr ""
+
+#: lib/providers.js:355
+msgid "Frequent"
+msgstr ""
+
+#: lib/providers.js:355
+msgid "Frequent Apps"
+msgstr ""
+
+#: lib/providers.js:366
+msgid "Run Command"
+msgstr ""
+
+#: lib/providers.js:368
+msgid "Press Enter to launch command"
+msgstr ""
+
+#: lib/providers.js:373
+msgid "Ctrl+Enter Run in terminal"
+msgstr ""
+
+#: lib/providers.js:378
+msgid "QuickSpot Command Failed"
+msgstr ""
+
+#: lib/providers.js:385
+msgid "QuickSpot Terminal Launch Failed"
+msgstr ""
+
+#: lib/providers.js:414
+msgid "Looking up…"
+msgstr ""
+
+#: lib/providers.js:417
+msgid "Loading"
+msgstr ""
+
+#: lib/providers.js:421
+#, javascript-format
+msgid "Querying online: %s"
+msgstr ""
+
+#: lib/providers.js:434 lib/providers.js:457
+msgid "Calculator & Converter"
+msgstr ""
+
+#: lib/providers.js:438
+msgid "FX"
+msgstr ""
+
+#: lib/providers.js:438
+msgid "Convert"
+msgstr ""
+
+#: lib/providers.js:447
+#, javascript-format
+msgid "Copied conversion result: %s"
+msgstr ""
+
+#: lib/providers.js:461
+msgid "Calc"
+msgstr ""
+
+#: lib/providers.js:470
+#, javascript-format
+msgid "Copied calculation result: %s"
+msgstr ""
+
+#: lib/providers.js:499
+msgid "Settings"
+msgstr ""
+
+#: lib/providers.js:501
+msgid "GNOME Settings"
+msgstr ""
+
+#: lib/providers.js:530
+msgid "System Action"
+msgstr ""
+
+#: lib/searchUtils.js:33
+msgid "Disabled"
+msgstr ""

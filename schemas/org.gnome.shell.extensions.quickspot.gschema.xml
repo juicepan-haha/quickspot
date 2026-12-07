@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.quickspot" path="/org/gnome/shell/extensions/quickspot/">
+    <key name="quickspot-toggle-shortcut" type="as">
+      <default><![CDATA[['<Control>space']]]></default>
+      <summary>Namespaced shortcut to toggle QuickSpot (avoids global Mutter keybinding collisions)</summary>
+    </key>
+    <key name="toggle-shortcut" type="as">
+      <default><![CDATA[['<Control>space']]]></default>
+      <summary>Legacy shortcut key kept for one-time automatic migration</summary>
+    </key>
+    <key name="theme" type="s">
+      <default>'auto'</default>
+      <summary>Theme preference (auto, dark, light)</summary>
+    </key>
+    <key name="font-size" type="s">
+      <default>'medium'</default>
+      <summary>Font size scale (small, medium, large)</summary>
+    </key>
+    <key name="panel-width" type="i">
+      <default>820</default>
+      <summary>Width of the Spotlight panel in pixels</summary>
+    </key>
+    <key name="show-preview" type="b">
+      <default>true</default>
+      <summary>Show right-hand preview pane</summary>
+    </key>
+    <key name="search-engine" type="s">
+      <default>'google'</default>
+      <summary>Default web search engine (google, bing, duckduckgo, baidu)</summary>
+    </key>
+    <key name="enable-global-files" type="b">
+      <default>true</default>
+      <summary>Enable async global file search (fd / localsearch)</summary>
+    </key>
+    <key name="enable-dbus-providers" type="b">
+      <default>true</default>
+      <summary>Enable GNOME native D-Bus SearchProvider2 integration</summary>
+    </key>
+    <key name="enable-bookmarks" type="b">
+      <default>true</default>
+      <summary>Enable browser bookmarks search</summary>
+    </key>
+    <key name="enable-clipboard" type="b">
+      <default>true</default>
+      <summary>Enable clipboard history search</summary>
+    </key>
+    <key name="enable-dictionary" type="b">
+      <default>true</default>
+      <summary>Enable online dictionary and translation lookup</summary>
+    </key>
+    <key name="proxy-url" type="s">
+      <default>''</default>
+      <summary>Optional HTTP/SOCKS proxy URL (e.g. http://127.0.0.1:7897)</summary>
+    </key>
+  </schema>
+</schemalist>

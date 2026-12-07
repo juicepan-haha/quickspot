@@ -1,0 +1,404 @@
+/* QuickSpot v2 - Balanced macOS Spotlight typography & styling for GNOME 51 */
+
+.quickspot-backdrop {
+    background-color: transparent;
+}
+
+.quickspot-panel {
+    color: #ffffff;
+    background-color: rgba(30, 30, 35, 0.96);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 16px;
+    box-shadow: none;
+    padding: 0;
+}
+
+.quickspot-input-box {
+    padding: 14px 18px;
+    spacing: 12px;
+}
+
+.quickspot-search-icon {
+    icon-size: 20px;
+    color: rgba(255, 255, 255, 0.65);
+}
+
+.quickspot-entry {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    color: #ffffff;
+    font-size: 15pt;
+    font-weight: 400;
+    caret-color: #62a0ea;
+    selected-color: #ffffff;
+    selection-background-color: rgba(46, 118, 224, 0.55);
+    padding: 2px 0;
+}
+
+.quickspot-entry StLabel.hint-text {
+    color: rgba(255, 255, 255, 0.36);
+}
+
+.quickspot-divider {
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.10);
+}
+
+.quickspot-body {
+    max-height: 460px;
+}
+
+.quickspot-scroll {
+    max-height: 460px;
+    min-width: 0;
+}
+
+.quickspot-results-list {
+    padding: 6px 10px 10px 10px;
+    spacing: 2px;
+}
+
+.quickspot-group-header {
+    color: rgba(255, 255, 255, 0.46);
+    font-size: 9.5pt;
+    font-weight: 700;
+    padding: 8px 10px 4px 10px;
+}
+
+.quickspot-item {
+    border-radius: 10px;
+    padding: 8px 12px;
+    spacing: 12px;
+    background-color: transparent;
+    transition-duration: 70ms;
+}
+
+.quickspot-item:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.quickspot-item-selected,
+.quickspot-item-selected:hover {
+    color: #ffffff;
+    background-color: rgba(46, 118, 224, 0.90);
+}
+
+.quickspot-item-icon {
+    icon-size: 32px;
+    width: 32px;
+    height: 32px;
+}
+
+.quickspot-item-text-box {
+    spacing: 2px;
+}
+
+.quickspot-item-title {
+    color: #ffffff;
+    font-size: 12pt;
+    font-weight: 600;
+}
+
+.quickspot-item-subtitle {
+    color: rgba(255, 255, 255, 0.56);
+    font-size: 10pt;
+}
+
+.quickspot-item-selected .quickspot-item-subtitle {
+    color: rgba(255, 255, 255, 0.88);
+}
+
+.quickspot-item-index {
+    color: rgba(255, 255, 255, 0.36);
+    font-size: 9.5pt;
+    font-weight: 600;
+    padding: 2px 6px;
+}
+
+.quickspot-item-selected .quickspot-item-index {
+    color: rgba(255, 255, 255, 0.90);
+}
+
+.quickspot-item-badge {
+    color: rgba(255, 255, 255, 0.50);
+    font-size: 9.5pt;
+    font-weight: 500;
+    padding: 2px 8px;
+    border-radius: 6px;
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.quickspot-item-selected .quickspot-item-badge {
+    color: rgba(255, 255, 255, 0.95);
+    background-color: rgba(255, 255, 255, 0.20);
+}
+
+/* Right Preview Pane */
+.quickspot-vdivider {
+    width: 1px;
+    background-color: rgba(255, 255, 255, 0.10);
+}
+
+.quickspot-preview-scroll {
+    width: 310px;
+    max-height: 460px;
+}
+
+.quickspot-preview {
+    padding: 20px 18px;
+    spacing: 10px;
+}
+
+.quickspot-preview-icon {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.quickspot-preview-title {
+    color: #ffffff;
+    font-size: 14.5pt;
+    font-weight: 700;
+    padding-top: 4px;
+}
+
+.quickspot-preview-subtitle {
+    color: rgba(255, 255, 255, 0.64);
+    font-size: 10.5pt;
+    padding-bottom: 6px;
+}
+
+.quickspot-preview-tag {
+    color: #78aeed;
+    font-size: 10pt;
+    font-weight: 600;
+}
+
+.quickspot-preview-math-result {
+    color: #ffffff;
+    font-size: 22pt;
+    font-weight: 700;
+    padding: 14px 6px;
+}
+
+.quickspot-preview-body {
+    color: rgba(255, 255, 255, 0.86);
+    font-size: 10.5pt;
+}
+
+.quickspot-preview-row {
+    spacing: 10px;
+    padding: 4px 0;
+    border-bottom-width: 1px;
+    border-color: rgba(255, 255, 255, 0.07);
+}
+
+.quickspot-preview-key {
+    color: rgba(255, 255, 255, 0.46);
+    font-size: 10pt;
+}
+
+.quickspot-preview-val {
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 10pt;
+}
+
+.quickspot-preview-code {
+    background-color: rgba(0, 0, 0, 0.28);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    padding: 10px;
+    color: rgba(255, 255, 255, 0.86);
+    font-family: monospace;
+    font-size: 10pt;
+}
+
+/* Footer */
+.quickspot-footer {
+    padding: 10px 18px;
+    border-top-width: 1px;
+    border-color: rgba(255, 255, 255, 0.08);
+    spacing: 12px;
+}
+
+.quickspot-footer-hint {
+    color: rgba(255, 255, 255, 0.44);
+    font-size: 9.5pt;
+}
+
+.quickspot-footer-action {
+    color: #78aeed;
+    font-size: 9.5pt;
+    font-weight: 600;
+}
+
+/* --- Light Theme Variant --- */
+
+.quickspot-panel.quickspot-light {
+    color: #1c1c1e;
+    background-color: rgba(248, 248, 251, 0.96);
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    box-shadow: none;
+}
+
+.quickspot-light .quickspot-search-icon {
+    color: rgba(0, 0, 0, 0.55);
+}
+
+.quickspot-light .quickspot-entry {
+    color: #1c1c1e;
+    caret-color: #1c71d8;
+}
+
+.quickspot-light .quickspot-entry StLabel.hint-text {
+    color: rgba(0, 0, 0, 0.36);
+}
+
+.quickspot-light .quickspot-divider,
+.quickspot-light .quickspot-vdivider {
+    background-color: rgba(0, 0, 0, 0.09);
+}
+
+.quickspot-light .quickspot-group-header {
+    color: rgba(0, 0, 0, 0.46);
+}
+
+.quickspot-light .quickspot-item:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.quickspot-light .quickspot-item-selected,
+.quickspot-light .quickspot-item-selected:hover {
+    color: #ffffff;
+    background-color: rgba(46, 118, 224, 0.90);
+}
+
+.quickspot-light .quickspot-preview-icon {
+    color: rgba(0, 0, 0, 0.78);
+}
+
+.quickspot-light .quickspot-item-title {
+    color: #1c1c1e;
+}
+
+.quickspot-light .quickspot-item-subtitle {
+    color: rgba(0, 0, 0, 0.56);
+}
+
+.quickspot-light .quickspot-item-index {
+    color: rgba(0, 0, 0, 0.34);
+}
+
+.quickspot-light .quickspot-item-badge {
+    color: rgba(0, 0, 0, 0.55);
+    background-color: rgba(0, 0, 0, 0.06);
+}
+
+.quickspot-light .quickspot-item-selected .quickspot-item-title,
+.quickspot-light .quickspot-item-selected .quickspot-item-subtitle,
+.quickspot-light .quickspot-item-selected .quickspot-item-index,
+.quickspot-light .quickspot-item-selected .quickspot-item-badge {
+    color: #ffffff;
+}
+
+.quickspot-light .quickspot-preview-title,
+.quickspot-light .quickspot-preview-math-result {
+    color: #1c1c1e;
+}
+
+.quickspot-light .quickspot-preview-subtitle,
+.quickspot-light .quickspot-preview-body {
+    color: rgba(0, 0, 0, 0.72);
+}
+
+.quickspot-light .quickspot-preview-tag,
+.quickspot-light .quickspot-footer-action {
+    color: #1c71d8;
+}
+
+.quickspot-light .quickspot-preview-row {
+    border-color: rgba(0, 0, 0, 0.07);
+}
+
+.quickspot-light .quickspot-preview-key {
+    color: rgba(0, 0, 0, 0.48);
+}
+
+.quickspot-light .quickspot-preview-val {
+    color: rgba(0, 0, 0, 0.85);
+}
+
+.quickspot-light .quickspot-preview-code {
+    background-color: rgba(0, 0, 0, 0.05);
+    border-color: rgba(0, 0, 0, 0.08);
+    color: #242426;
+}
+
+.quickspot-light .quickspot-footer {
+    border-color: rgba(0, 0, 0, 0.08);
+}
+
+.quickspot-light .quickspot-footer-hint {
+    color: rgba(0, 0, 0, 0.48);
+}
+
+/* --- Proportional Font Size Scales --- */
+
+.quickspot-font-small .quickspot-entry {
+    font-size: 13.5pt;
+}
+.quickspot-font-small .quickspot-preview-title {
+    font-size: 13pt;
+}
+.quickspot-font-small .quickspot-item-title {
+    font-size: 10.5pt;
+}
+.quickspot-font-small .quickspot-preview-subtitle,
+.quickspot-font-small .quickspot-preview-body {
+    font-size: 9.5pt;
+}
+.quickspot-font-small .quickspot-item-subtitle,
+.quickspot-font-small .quickspot-preview-key,
+.quickspot-font-small .quickspot-preview-val,
+.quickspot-font-small .quickspot-preview-code {
+    font-size: 9pt;
+}
+.quickspot-font-small .quickspot-group-header,
+.quickspot-font-small .quickspot-item-index,
+.quickspot-font-small .quickspot-item-badge,
+.quickspot-font-small .quickspot-footer-hint,
+.quickspot-font-small .quickspot-footer-action {
+    font-size: 8.5pt;
+}
+.quickspot-font-small .quickspot-preview-math-result {
+    font-size: 19pt;
+}
+
+.quickspot-font-large .quickspot-entry {
+    font-size: 17pt;
+}
+.quickspot-font-large .quickspot-preview-title {
+    font-size: 16.5pt;
+}
+.quickspot-font-large .quickspot-item-title {
+    font-size: 13.5pt;
+}
+.quickspot-font-large .quickspot-preview-subtitle,
+.quickspot-font-large .quickspot-preview-body {
+    font-size: 12pt;
+}
+.quickspot-font-large .quickspot-item-subtitle,
+.quickspot-font-large .quickspot-preview-key,
+.quickspot-font-large .quickspot-preview-val,
+.quickspot-font-large .quickspot-preview-code {
+    font-size: 11pt;
+}
+.quickspot-font-large .quickspot-group-header,
+.quickspot-font-large .quickspot-item-index,
+.quickspot-font-large .quickspot-item-badge,
+.quickspot-font-large .quickspot-footer-hint,
+.quickspot-font-large .quickspot-footer-action {
+    font-size: 10.5pt;
+}
+.quickspot-font-large .quickspot-preview-math-result {
+    font-size: 26pt;
+}

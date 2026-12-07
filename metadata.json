@@ -1,0 +1,11 @@
+{
+  "uuid": "quickspot@wentworth",
+  "name": "QuickSpot",
+  "description": "A fast, macOS Spotlight-style launcher for GNOME 51 with zero Overview patching. Search apps (with Chinese Pinyin & frecency), open windows, GNOME Settings panels, recent & global files (fd/localsearch), D-Bus SearchProvider2, browser bookmarks, clipboard history, math calculator, unit & currency conversions, and optional on-demand online dictionary/translation (toggleable in Preferences).",
+  "shell-version": [
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.quickspot",
+  "gettext-domain": "quickspot@wentworth",
+  "url": "https://github.com/juicepan-haha/quickspot"
+}
