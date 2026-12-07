@@ -45,6 +45,7 @@ assert(!cssSrc.includes('min-width: 340px'), '.quickspot-scroll must not force 3
 // 4. EGO hygiene: zero module-scope Gio.Settings in providers.js, zero _promisify, raw status_code in extras.js
 const providersSrc = readText('lib/providers.js');
 assert(!providersSrc.includes('new Gio.Settings'), 'providers.js must not instantiate module-scope Gio.Settings');
+assert(providersSrc.includes('resolveVisibleShellApp'), 'providers.js resolves visible Shell.App from get_installed() and search()');
 const extrasSrc = readText('lib/extras.js');
 assert(extrasSrc.includes('msg.status_code') && !extrasSrc.includes('msg.get_status()'), 'extras.js reads raw numeric status_code for HTTP 429 safety');
 

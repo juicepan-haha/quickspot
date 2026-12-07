@@ -7,6 +7,7 @@ import {
     hasPrimaryShortcutModifier,
     formatShortcut,
     migrateLegacyShortcut,
+    resolveVisibleShellApp,
 } from '../lib/searchUtils.js';
 
 function assert(cond, msg) {
@@ -90,5 +91,56 @@ const fakeSettings = {
 assert(migrateLegacyShortcut(fakeSettings) === true, 'migrates legacy toggle-shortcut');
 assert(store['quickspot-toggle-shortcut'][0] === '<Alt>space', 'preserves Alt+Space');
 assert(migrateLegacyShortcut(fakeSettings) === false, 'does not overwrite migrated key');
+
+// 6. Shell.App resolution & NoDisplay (should_show === false) filtering
+{
+    const fakeShellApps = new Map([
+        ['com.tencent.wechat.desktop', {
+            get_id: () => 'com.tencent.wechat.desktop',
+            get_app_info: () => ({should_show: () => true}),
+            get_windows: () => [],
+            create_icon_texture: () => ({}),
+        }],
+        ['com.microsoft.VSCode.UrlHandler.desktop', {
+            get_id: () => 'com.microsoft.VSCode.UrlHandler.desktop',
+            get_app_info: () => ({should_show: () => false}),
+            get_windows: () => [],
+        }],
+    ]);
+    const fakeAppSystem = {
+        lookup_app: id => fakeShellApps.get(id) || null,
+    };
+
+    // Case A: Gio.DesktopAppInfo returned by get_installed() (no get_windows / no get_app_info)
+    const visibleDesktopInfo = {
+        get_id: () => 'com.tencent.wechat.desktop',
+        should_show: () => true,
+    };
+    const resolvedWeChat = resolveVisibleShellApp(fakeAppSystem, visibleDesktopInfo);
+    assert(
+        resolvedWeChat && typeof resolvedWeChat.get_windows === 'function',
+        'resolves Gio.DesktopAppInfo via lookup_app into real Shell.App with get_windows()',
+    );
+
+    // Case B: Hidden NoDisplay=true DesktopAppInfo from get_installed()
+    const hiddenDesktopInfo = {
+        get_id: () => 'com.microsoft.VSCode.UrlHandler.desktop',
+        should_show: () => false,
+    };
+    assert(
+        resolveVisibleShellApp(fakeAppSystem, hiddenDesktopInfo) === null,
+        'filters out NoDisplay=true DesktopAppInfo',
+    );
+
+    // Case C: Hidden NoDisplay=true Shell.App from DesktopAppInfo.search() + lookup_app()
+    assert(
+        resolveVisibleShellApp(fakeAppSystem, fakeShellApps.get('com.microsoft.VSCode.UrlHandler.desktop')) === null,
+        'filters out NoDisplay=true Shell.App from native search',
+    );
+
+    // Case D: Broken desktop file whose get_id() throws
+    const badInfo = {get_id: () => { throw new Error('invalid encoding'); }};
+    assert(resolveVisibleShellApp(fakeAppSystem, badInfo) === null, 'safely ignores malformed AppInfo');
+}
 
 console.log('test_providers_and_ui_logic PASSED');
