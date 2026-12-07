@@ -33,7 +33,9 @@ pack:
 
 install: pack
 	rm -rf "$(INSTALL_DIR)"
-	gnome-extensions install --force $(ZIP_FILE)
+	mkdir -p "$(INSTALL_DIR)"
+	python3 -m zipfile -e $(ZIP_FILE) "$(INSTALL_DIR)"
+	glib-compile-schemas --strict "$(INSTALL_DIR)/schemas"
 	chmod 0644 "$(INSTALL_DIR)/schemas/gschemas.compiled"
 	@echo "Installed to $(INSTALL_DIR). Log out and back in on Wayland to load new JS modules."
 
